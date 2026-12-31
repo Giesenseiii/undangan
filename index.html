@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Undangan Pernikahan Diana &amp; Ahmad</title>
+<link href="https://fonts.googleapis.com/css2?family=Amiri&family=Great+Vibes&family=Imperial+Script&family=Playfair+Display&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#163d6e;--biru:#94b5d3;--muda:#eef6fd;--abu:#5f7590}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:400 .92rem/1.9 Poppins,sans-serif;color:var(--abu);background:#f4f9fe;text-align:center}
+main,#cover{max-width:600px;margin:auto;background:#fff}
+section{position:relative;padding:72px 24px;overflow:hidden}
+.muda{background:var(--muda)}
+h1,.skrip{font-family:'Imperial Script','Great Vibes',cursive;font-weight:400;color:var(--navy);font-size:clamp(3.2rem,13vw,5rem);line-height:1.2}
+h2,h3{font-family:'Playfair Display',serif;font-weight:400;color:var(--navy);line-height:1.4;margin-bottom:14px}
+h2{font-size:2.1rem}h3{font-size:1.5rem}
+.kecil{font-size:.7rem;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:#47719d}
+.garis{margin:24px 0;color:var(--biru)}.garis:before,.garis:after{content:"";display:inline-block;width:50px;border-top:1px solid var(--biru);margin:0 12px;vertical-align:middle}
+#cover{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:18px;background:var(--muda)}
+img{width:min(280px,75%);mix-blend-mode:multiply;-webkit-mask-image:radial-gradient(closest-side,#000 80%,transparent 125%)}
+.tombol{display:inline-block;background:var(--navy);color:#fff;border:1px solid var(--navy);border-radius:40px;padding:12px 28px;font:600 .85rem Poppins,sans-serif;text-decoration:none;cursor:pointer}
+.putih{background:#fff;color:var(--navy);border-color:#c9dcee}
+.kartu{background:#fafcff;border:1px solid #d9e8f5;border-radius:22px;padding:28px 22px;margin:18px auto;max-width:480px;box-shadow:0 10px 30px #163d6e0d}
+.nomor{font:1.5rem 'Playfair Display',serif;color:var(--navy);letter-spacing:.08em}
+#hitung{display:flex;gap:10px;justify-content:center;margin-top:18px}
+#hitung span{flex:1;max-width:105px;background:var(--muda);border-radius:14px;padding:12px 0;font-size:.7rem}
+#hitung b{display:block;font:2rem 'Playfair Display',serif;color:var(--navy)}
+label{display:block;text-align:left;font-weight:600;font-size:.8rem;color:var(--navy);margin-bottom:14px}
+input,select,textarea{display:block;width:100%;padding:12px;margin-top:6px;border:1px solid #c9dcee;border-radius:12px;font:inherit;background:#fff}
+form .tombol{width:100%}
+#daftar div{background:#fff;border-radius:14px;padding:12px 16px;margin:10px 0;text-align:left;overflow-wrap:anywhere}
+.bunga{position:absolute;width:70px;height:70px;border-radius:50%;background:radial-gradient(circle,#f6e9da 22%,transparent 23%),conic-gradient(var(--biru) 0 14%,#0000 0 20%,var(--biru) 0 34%,#0000 0 40%,var(--biru) 0 54%,#0000 0 60%,var(--biru) 0 74%,#0000 0 80%,var(--biru) 0 94%,#0000 0);opacity:.85;pointer-events:none}
+.ki{left:-22px;top:-18px}.ka{right:-22px;bottom:-18px}
+nav{position:fixed;right:10px;top:35%;display:grid;background:var(--navy);border-radius:30px;padding:8px}
+nav a{text-decoration:none;color:#fff;padding:4px 6px;font-size:1.1rem}
+#musik{position:fixed;left:14px;bottom:14px;width:48px;height:48px;padding:0}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+
+<header id="cover">
+  <p class="kecil">The wedding of</p>
+  <h1>Diana &amp; Ahmad</h1>
+  <img src="pasangan.png" alt="Ilustrasi Diana dan Ahmad">
+  <p class="kecil">10 Januari 2027</p>
+  <button class="tombol" id="buka">✉ Buka Undangan</button>
+</header>
+
+<main id="isi" hidden>
+<section id="home"><i class="bunga ki"></i>
+  <p class="kecil">Dengan penuh cinta</p>
+  <p>Kepada <strong id="tamu">Bapak/Ibu/Saudara/i</strong></p><br>
+  <p>Tanpa Mengurangi Rasa Hormat,<br>Kami Mengundang Anda untuk Hadir<br>di Acara Pernikahan Kami</p>
+  <p class="garis">✦</p>
+  <h1>Diana &amp; Ahmad</h1>
+  <img src="pasangan.png" alt="">
+  <p>Dua hati, satu perjalanan indah.</p>
+</section>
+
+<section class="muda" id="ayat"><i class="bunga ki"></i><i class="bunga ka"></i>
+  <p class="kecil">Dalam setiap takdir-Nya</p>
+  <p lang="ar" dir="rtl" style="font:2rem/2 Amiri,serif;color:var(--navy)">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+  <p class="garis">✦</p>
+  <h3 style="font-size:1.2rem;line-height:2">“Mahasuci (Allah) yang telah menciptakan semuanya berpasang-pasangan, baik dari apa yang ditumbuhkan oleh bumi dan dari diri mereka sendiri, maupun dari apa yang tidak mereka ketahui.”</h3>
+  <p class="kecil">QS. Yasin: 36</p>
+</section>
+
+<section id="acara">
+  <p class="kecil">A moment to remember</p>
+  <h2>Save The Date</h2><p class="garis">✦</p>
+  <h2>Diana Septiani<br>&amp;<br>Ahmad Sahadi</h2>
+  <div class="kartu"><h3>Minggu, 10 Januari 2027</h3><p>Pukul 10.00 WIB s/d selesai</p></div>
+  <p class="kecil">Menuju hari bahagia</p>
+  <div id="hitung"></div>
+</section>
+
+<section class="muda"><i class="bunga ki"></i><i class="bunga ka"></i>
+  <p class="kecil">Tempat kami merayakan cinta</p>
+  <h2>Lokasi Acara</h2>
+  <div class="kartu">
+    <p>Jl. Manunggal Jaya Blok Juana 3 No. 4<br>RT 06/08, Kel. Pedas<br>Tanah Sareal - Kota Bogor</p><br>
+    <a class="tombol" id="peta" target="_blank" rel="noopener" href="https://maps.app.goo.gl/f1rsQMm3spXWf2QZA">Cek Google Maps</a>
+  </div>
+</section>
+
+<section id="kado"><i class="bunga ka"></i>
+  <p class="kecil">Tanda kasih</p>
+  <h2>Wedding Gift</h2>
+  <p>Doa restu Anda merupakan karunia yang sangat berarti bagi kami. Dan jika memberi adalah ungkapan tanda kasih Anda, Anda bisa memberikan kado secara cashless.</p>
+  <div class="kartu"><h3>BRI</h3><p class="nomor">0112 3989 509</p><p>A.N. AHMAD SAHADI</p><button class="tombol putih salin" data-no="01123989509">Salin Nomor Rekening</button></div>
+  <div class="kartu"><h3>BCA</h3><p class="nomor">8721166759</p><p>A.N. DIANA SEPTIANI</p><button class="tombol putih salin" data-no="8721166759">Salin Nomor Rekening</button></div>
+  <a class="tombol putih" id="wa" target="_blank" rel="noopener">Konfirmasi via WhatsApp</a>
+</section>
+
+<section class="muda">
+  <p class="kecil">Kata-kata penuh makna</p>
+  <h2>Ucapan &amp; Doa</h2>
+  <p>Tiada yang dapat kami ungkapkan selain rasa terima kasih yang tulus apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu kepada kami.</p>
+  <form class="kartu">
+    <label>Nama tamu<input name="nama" maxlength="60" placeholder="Nama Anda" required></label>
+    <label>Ucapan dan doa<textarea name="ucapan" rows="4" maxlength="300" placeholder="Tuliskan ucapan terbaik Anda..." required></textarea></label>
+    <input type="hidden" name="hadir" value="-">
+    <button class="tombol">Kirim Ucapan</button><p role="status"></p>
+  </form>
+  <h3>Ucapan dari para tamu</h3>
+  <div id="daftar">Belum ada ucapan. Jadilah yang pertama mengirim doa.</div>
+</section>
+
+<section>
+  <p class="kecil">Kami menantikan kehadiran Anda</p>
+  <h2>Konfirmasi Kehadiran</h2>
+  <p>Mohon beri kabar agar kami dapat menyambut Anda dengan baik.</p>
+  <form class="kartu">
+    <label>Nama tamu<input name="nama" maxlength="60" placeholder="Nama Anda" required></label>
+    <label>Jumlah orang yang hadir<input name="jumlah" type="number" min="1" max="5" value="1"></label>
+    <label>Status kehadiran<select name="hadir"><option>Hadir</option><option>Tidak hadir</option></select></label>
+    <button class="tombol">Kirim Konfirmasi</button><p role="status"></p>
+  </form>
+</section>
+
+<section class="muda"><i class="bunga ka"></i>
+  <p class="skrip">Diana &amp; Ahmad</p>
+  <p class="kecil">Terima kasih atas doa dan restu Anda</p>
+</section>
+
+<nav><a href="#home" aria-label="Beranda">⌂</a><a href="#ayat" aria-label="Ayat">♡</a><a href="#acara" aria-label="Acara">▦</a><a href="#kado" aria-label="Kado">🎁</a></nav>
+<button class="tombol" id="musik" aria-label="Putar atau jeda musik">♫</button>
+<audio id="lagu" src="musik.mp3" loop></audio>
+</main>
+
+<script>
+// ===== ISI DUA BAGIAN INI =====
+const URL_API = https://script.google.com/macros/s/AKfycbwOELqVkYSGqDBriPHlokBKIfvc__iNYkLNKOz4OnQMaOnqz4MQteKrtc2IibDSNUOlEw/exec;
+const NO_WA = '62895363943705';
+
+const $ = id => document.getElementById(id);
+$('wa').href = `https://wa.me/${NO_WA}?text=` + encodeURIComponent('Assalamu’alaikum, saya sudah mengirim kado pernikahan.');
+
+const to = new URLSearchParams(location.search).get('to');
+if (to) { $('tamu').textContent = to; document.querySelectorAll('[name=nama]').forEach(i => i.value = to); }
+
+$('buka').onclick = () => {
+  $('isi').hidden = false; $('cover').hidden = true; scrollTo(0, 0);
+  $('lagu').play().catch(() => {});
+};
+$('musik').onclick = () => $('lagu').paused ? $('lagu').play() : $('lagu').pause();
+$('lagu').onerror = () => $('musik').hidden = true;
+
+document.querySelectorAll('.salin').forEach(b => b.onclick = async () => {
+  try { await navigator.clipboard.writeText(b.dataset.no); b.textContent = 'Tersalin ✓'; }
+  catch { b.textContent = 'Salin manual, ya'; }
+});
+
+function hitung() {
+  const s = Math.max(0, (new Date('2027-01-10T10:00:00+07:00') - Date.now()) / 1000);
+  $('hitung').innerHTML = [['Hari',s/86400],['Jam',s/3600%24],['Menit',s/60%60],['Detik',s%60]]
+    .map(([l,v]) => `<span><b>${String(Math.floor(v)).padStart(2,'0')}</b>${l}</span>`).join('');
+}
+hitung(); setInterval(hitung, 1000);
+
+async function muat() {
+  try {
+    const list = (await (await fetch(URL_API)).json()).filter(x => x.ucapan);
+    if (!list.length) return;
+    $('daftar').replaceChildren(...list.map(x => {
+      const d = document.createElement('div'), b = document.createElement('strong'), p = document.createElement('p');
+      b.textContent = x.nama; p.textContent = x.ucapan; d.append(b, p); return d;
+    }));
+  } catch {}
+}
+muat();
+
+document.querySelectorAll('form').forEach(f => f.onsubmit = async e => {
+  e.preventDefault();
+  const btn = f.querySelector('button'), status = f.querySelector('[role=status]');
+  btn.disabled = true; status.textContent = 'Mengirim…';
+  try {
+    const r = await (await fetch(URL_API, {method:'POST', body:new URLSearchParams(new FormData(f))})).json();
+    if (!r.ok) throw 0;
+    status.textContent = 'Terkirim. Terima kasih!'; f.reset(); muat();
+  } catch { status.textContent = 'Gagal terkirim. Cek koneksi lalu coba lagi.'; }
+  btn.disabled = false;
+});
+</script>
+</body>
+</html>
